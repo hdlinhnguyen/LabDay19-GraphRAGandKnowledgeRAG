@@ -1,0 +1,11 @@
+.env
+.venv/
+.DS_Store
+benchmark_answers_cache_ollama.json
+prepare_and_run_notebook.py
+monitor_and_push.py
+check_notebook_status.py
+run_execution_pipeline.py
+run_notebook_cells.py
+modify_notebook.py
+*.json
